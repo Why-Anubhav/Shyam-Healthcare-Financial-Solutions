@@ -187,7 +187,7 @@ ul,ol{margin:0;padding:0}
 .footer-policy{display:flex;gap:1.2rem;flex-wrap:wrap}
 
 /* WhatsApp float */
-.wa-float{position:fixed;right:1.1rem;bottom:1.1rem;z-index:90;display:inline-flex;align-items:center;gap:.5rem;background:#1FA855;color:#fff;text-decoration:none;font-weight:700;padding:.85rem 1.1rem;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.25);min-height:48px}
+.wa-float{position:fixed;left:max(1rem,env(safe-area-inset-left));bottom:max(1rem,env(safe-area-inset-bottom));z-index:90;display:inline-flex;align-items:center;gap:.5rem;background:#1FA855;color:#fff;text-decoration:none;font-weight:700;padding:.85rem 1.1rem;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.25);min-height:48px}
 .wa-float:hover{background:#178a45;color:#fff}.wa-float .icon{width:1.5em;height:1.5em}
 
 /* Responsive */
@@ -343,3 +343,5 @@ ul,ol{margin:0;padding:0}
 @media (hover:none){.card:hover,.why:hover,.step:hover,.division:hover{transform:none}}
 @media (prefers-reduced-motion:reduce){.sh-tile{animation:none}.js .reveal{opacity:1;transform:none;transition:none}.card:hover,.why:hover,.step:hover,.division:hover{transform:none}}
 .js .reveal.in{transition:transform .25s ease,box-shadow .25s ease,border-color .25s,opacity .3s}
+
+@media (max-width:640px){.wa-float{width:58px;height:58px;padding:0;justify-content:center;border-radius:50%}.wa-float .icon{width:1.9em;height:1.9em}}
