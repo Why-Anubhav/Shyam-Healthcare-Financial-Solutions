@@ -1,0 +1,132 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">{{ site.name }} &middot; Lucknow</p>
+      <h1>Empowering Life.<br><span>Securing Futures.</span></h1>
+      <p class="lead">Comprehensive healthcare and financial solutions to protect what matters most and help you build a secure future.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary btn-lg" href="/services/">Explore Our Services</a>
+        <a class="btn btn-outline btn-lg" href="{{ '' | wa('Hello, I would like to talk to an expert about your services.') }}" target="_blank" rel="noopener">Talk to Our Expert</a>
+      </div>
+      <p class="hero-brand">{{ site.brand_statement }}</p>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <span class="hv-glow hv-glow-1"></span><span class="hv-glow hv-glow-2"></span>
+      <div class="hv-card hv-a">
+        <span class="hv-ic">{{ icon('stethoscope') }}</span>
+        <strong>Healthcare</strong>
+        <div class="hv-chips"><i>TPA</i><i>Claims</i><i>Pharmacy audit</i></div>
+      </div>
+      <div class="hv-card hv-b">
+        <span class="hv-ic">{{ icon('shield-check') }}</span>
+        <strong>Insurance</strong>
+        <div class="hv-chips"><i>Life</i><i>Health</i><i>Motor</i></div>
+      </div>
+      <div class="hv-card hv-c">
+        <span class="hv-ic">{{ icon('trending-up') }}</span>
+        <strong>SIP &amp; Mutual Funds</strong>
+        <svg class="hv-chart" viewBox="0 0 200 60" preserveAspectRatio="none"><defs><linearGradient id="hvg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9A14A" stop-opacity=".35"/><stop offset="1" stop-color="#C9A14A" stop-opacity="0"/></linearGradient></defs><path class="hv-area" d="M0,50 C30,46 50,52 80,38 C110,24 130,34 160,16 L200,6 L200,60 L0,60 Z" fill="url(#hvg)"/><path class="hv-line" d="M0,50 C30,46 50,52 80,38 C110,24 130,34 160,16 L200,6" fill="none" stroke="#7A1F2B" stroke-width="3" stroke-linecap="round" pathLength="1"/></svg>
+      </div>
+      <div class="hv-card hv-d">
+        <span class="hv-ic">{{ icon('home') }}</span>
+        <strong>Loans</strong>
+        <div class="hv-chips"><i>Home</i><i>Car</i><i>Business</i></div>
+      </div>
+      <div class="hv-core">
+        <span class="hv-ring"></span>
+        {% if site.assets.logo %}<img src="{{ site.assets.logo }}" alt="" width="112" height="112">{% else %}{{ icon('shield-check') }}{% endif %}
+      </div>
+      <span class="hv-pill hv-p1">{{ icon('check') }}Claim support</span>
+      <span class="hv-pill hv-p2">{{ icon('check') }}TPA empanelment</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about-intro">
+  <div class="container intro-grid">
+    <div>
+      <p class="eyebrow">Who we are</p>
+      <h2>One destination for health, wealth &amp; peace of mind.</h2>
+    </div>
+    <div>
+      <p>{{ site.name }} brings healthcare assistance and financial services together under one roof. From helping hospitals and pharmacies with insurance and audit needs, to guiding families through insurance, investments and loans, our team is here to simplify complex decisions.</p>
+      <p>Based on Malhour Road, Lucknow, we focus on clear explanations, personal attention and long-term relationships.</p>
+      <a class="link-arrow" href="/about/">Read more about us {{ icon('arrow-right') }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Two divisions</p>
+      <h2>Healthcare and financial solutions, together</h2>
+    </div>
+    <div class="grid grid-2">
+      {% for key in ['healthcare', 'financial'] %}
+      {% set d = divisions[key] %}
+      <article class="division division-{{ key }}">
+        <span class="card-icon">{{ icon(d.icon) }}</span>
+        <h3>{{ d.title }}</h3>
+        <p>{{ d.summary }}</p>
+        <ul class="check-list">
+          {% for i in d['items'] %}<li>{{ icon('check') }}<a href="{{ i.url }}">{{ i.title }}</a></li>{% endfor %}
+        </ul>
+        <a class="btn {{ 'btn-primary' if key == 'healthcare' else 'btn-dark' }}" href="{{ d.url }}">Explore {{ d.title }}</a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow">Our services</p>
+      <h2>How we can help you</h2>
+      <p>Six focused services, each with personal guidance from our team.</p>
+    </div>
+    {% set list = services %}
+    {% include "partials/service-list-section.html" %}
+  </div>
+</section>
+
+{% include "partials/partners.html" %}
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow">Why choose us</p>
+      <h2>Support you can rely on</h2>
+    </div>
+    <div class="grid grid-3">
+      {% for w in site.why_choose %}
+      <div class="why">
+        <span class="card-icon">{{ icon(w.icon) }}</span>
+        <h3>{{ w.title }}</h3>
+        <p>{{ w.text }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow">How it works</p>
+      <h2>Four simple steps</h2>
+    </div>
+    {% set steps = site.how_it_works %}
+    {% include "partials/how-it-works.html" %}
+  </div>
+</section>
+
+{% include "partials/md.html" %}
+
+{# Testimonials intentionally omitted until genuine customer testimonials are provided. #}
+
+{% include "partials/cta.html" %}
+{% endblock %}

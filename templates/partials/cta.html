@@ -1,0 +1,12 @@
+<section class="cta-band">
+  <div class="container cta-inner">
+    <div>
+      <h2>{% if cta_title is defined %}{{ cta_title }}{% else %}Your Health &amp; Wealth, Our Responsibility.{% endif %}</h2>
+      <p>{% if cta_text is defined %}{{ cta_text }}{% else %}Connect with {{ site.name }} and let us help you find the right support.{% endif %}</p>
+    </div>
+    <div class="cta-buttons">
+      <a class="btn btn-gold" href="/contact/">Contact Us</a>
+      <a class="btn btn-ghost-light" href="{{ '' | wa(cta_wa if cta_wa is defined else 'Hello, I would like to know more about your services.') }}" target="_blank" rel="noopener">{{ icon('message-circle') }}WhatsApp Now</a>
+    </div>
+  </div>
+</section>

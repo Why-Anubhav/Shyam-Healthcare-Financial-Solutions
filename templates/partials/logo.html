@@ -1,0 +1,10 @@
+<a class="brand" href="/" aria-label="{{ site.name }}, home">
+  {% if site.assets.logo %}
+  <img class="brand-logo" src="{{ site.assets.logo }}" alt="{{ site.name }} logo" width="68" height="68">
+  <span class="brand-text"><strong>Shyam</strong><em>Healthcare &amp; Financial Solutions</em></span>
+  {% else %}
+  {# LOGO PLACEHOLDER: set "assets.logo" in data/site.json once the official logo is placed in static/logos/ #}
+  <span class="brand-ph" title="Official logo to be added">LOGO</span>
+  <span class="brand-text"><strong>Shyam</strong><em>Healthcare &amp; Financial Solutions</em></span>
+  {% endif %}
+</a>

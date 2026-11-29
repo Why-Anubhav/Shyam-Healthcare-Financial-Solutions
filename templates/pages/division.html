@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+{% set hero_title = division.title %}
+{% set hero_text = division.summary %}
+{% include "partials/page-hero.html" %}
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">What we offer</p>
+      <h2>{{ division.title }} at {{ site.short_name }}</h2>
+    </div>
+    <div class="grid grid-3">
+      {% for i in division['items'] %}
+      <a class="card tile-link" href="{{ i.url }}">
+        <span class="card-icon">{{ icon('check') }}</span>
+        <h3>{{ i.title }}</h3>
+        <span class="link-arrow">Learn more {{ icon('arrow-right') }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Services</p>
+      <h2>Detailed service pages</h2>
+    </div>
+    {% set list = services | selectattr('division', 'equalto', page.division) | list %}
+    {% include "partials/service-list-section.html" %}
+  </div>
+</section>
+{% include "partials/cta.html" %}
+{% endblock %}

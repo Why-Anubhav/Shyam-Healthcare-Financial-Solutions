@@ -1,0 +1,15 @@
+<article class="card service-card" data-division="{{ s.division }}">
+  <div class="sc-top">
+    <span class="card-icon">{{ icon(s.icon) }}</span>
+    <span class="sc-tag sc-tag-{{ s.division }}">{{ divisions[s.division].title }}</span>
+  </div>
+  <h3><a class="stretch" href="{{ s.url }}">{{ s.title }}</a></h3>
+  <p>{{ s.summary }}</p>
+  <ul class="sc-chips" aria-label="Includes">
+    {% for c in s.covers[:4] %}<li>{{ c.title }}</li>{% endfor %}
+  </ul>
+  <div class="card-actions">
+    <a class="link-arrow" href="{{ s.url }}">Learn More {{ icon('arrow-right') }}</a>
+    <a class="btn btn-outline btn-sm" href="{{ '' | wa(s.wa_message) }}" target="_blank" rel="noopener">Enquire Now</a>
+  </div>
+</article>

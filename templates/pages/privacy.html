@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+{% set hero_title = "Privacy Policy" %}
+{% set hero_text = "How this website handles information." %}
+{% include "partials/page-hero.html" %}
+<section class="section">
+  <div class="container narrow prose">
+    <p class="muted-note">Draft for review by the business and its legal adviser before publication. Last updated: {{ year }}.</p>
+    <h2>Information we collect</h2>
+    <p>This website does not contain forms and does not ask you to enter personal information. We do not use accounts, and we do not knowingly collect personal data through the site itself.</p>
+    <h2>When you contact us</h2>
+    <p>If you contact us by phone, WhatsApp or email, we receive the information you choose to share, such as your name, number and message. We use it only to respond to your enquiry and provide the service you ask about.</p>
+    <p>Please do not send medical records, bank details, passwords, OTPs or identity documents in a first message. We will tell you what is needed and how to share it.</p>
+    <h2>Third-party services</h2>
+    <ul>
+      <li><strong>WhatsApp (Meta):</strong> if you tap a WhatsApp button, you leave this site and your conversation is governed by WhatsApp's own terms and privacy policy.</li>
+      <li><strong>Google Maps:</strong> the Contact page embeds a Google map. Google may set cookies or collect usage data when it loads.</li>
+    </ul>
+    <p>Fonts and icons used on this site are served from our own server.</p>
+    <h2>Retention and your rights</h2>
+    <p>We keep enquiry details only as long as needed to assist you or as required by law. To ask us to correct or delete information you have shared, email <a href="{{ site.email | mailto }}">{{ site.email }}</a>.</p>
+    <h2>Contact</h2>
+    <p>{{ site.name }}, {{ site.address.one_line }}. {{ site.email }}.</p>
+  </div>
+</section>
+{% endblock %}

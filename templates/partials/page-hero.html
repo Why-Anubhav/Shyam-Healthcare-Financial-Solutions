@@ -1,0 +1,19 @@
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        {% for n, u in crumbs %}
+        <li>{% if not loop.last %}<a href="{{ u }}">{{ n }}</a>{% else %}<span aria-current="page">{{ n }}</span>{% endif %}</li>
+        {% endfor %}
+      </ol>
+    </nav>
+    <h1>{{ hero_title }}</h1>
+    <p class="lead">{{ hero_text }}</p>
+    {% if hero_wa is defined %}
+    <div class="btn-row">
+      <a class="btn btn-primary btn-lg" href="{{ '' | wa(hero_wa) }}" target="_blank" rel="noopener">{{ icon('message-circle') }}Enquire on WhatsApp</a>
+      <a class="btn btn-outline btn-lg" href="{{ site.phones[0].tel | tel }}">{{ icon('phone') }}Call {{ site.phones[0].display }}</a>
+    </div>
+    {% endif %}
+  </div>
+</section>

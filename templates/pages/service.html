@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block content %}
+{% set hero_title = service.title %}
+{% set hero_text = service.summary %}
+{% set hero_wa = service.wa_message %}
+{% include "partials/page-hero.html" %}
+
+<section class="section">
+  <div class="container narrow">
+    <p class="eyebrow">Overview</p>
+    <h2>{{ service.title }}</h2>
+    <p class="lead-dark">{{ service.intro }}</p>
+    {% if service.get('audience') %}<p><strong>Who it is for:</strong> {{ service.audience }}</p>{% endif %}
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head"><p class="eyebrow">What we cover</p><h2>Areas of assistance</h2></div>
+    <div class="grid grid-3">
+      {% for c in service.covers %}
+      <div class="card">
+        <span class="card-icon">{{ icon(c.icon) }}</span>
+        <h3>{{ c.title }}</h3>
+        <p>{{ c.text }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">Benefits</p>
+      <h2>What you gain</h2>
+      <ul class="check-list">
+        {% for b in service.benefits %}<li>{{ icon('check') }}<span>{{ b }}</span></li>{% endfor %}
+      </ul>
+    </div>
+    <div class="enquire-box">
+      <h3>Talk to our team</h3>
+      <p>Send us a message or call, and we will get back to you.</p>
+      <a class="btn btn-primary btn-block" href="{{ '' | wa(service.wa_message) }}" target="_blank" rel="noopener">{{ icon('message-circle') }}Enquire on WhatsApp</a>
+      {% for p in site.phones %}<a class="btn btn-outline btn-block" href="{{ p.tel | tel }}">{{ icon('phone') }}{{ p.display }}</a>{% endfor %}
+      <a class="btn btn-outline btn-block" href="{{ site.email | mailto('Enquiry: ' ~ service.title) }}">{{ icon('mail') }}Email us</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head center"><p class="eyebrow">How it works</p><h2>Our process</h2></div>
+    {% set steps = service.steps %}
+    {% include "partials/how-it-works.html" %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <div class="section-head"><p class="eyebrow">FAQ</p><h2>Frequently asked questions</h2></div>
+    {% set faqs = service.faqs %}
+    {% include "partials/faq.html" %}
+    <aside class="disclaimer" role="note">
+      {{ icon('circle-alert') }}
+      <p><strong>Important:</strong> {{ service.disclaimer }}</p>
+    </aside>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head"><p class="eyebrow">Related</p><h2>Other services</h2></div>
+    {% set list = services | rejectattr('slug', 'equalto', service.slug) | list %}
+    <div class="grid grid-3">
+      {% for s in list[:3] %}{% include "partials/service-card.html" %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+{% set cta_title = "Ready to talk about " ~ service.title ~ "?" %}
+{% set cta_wa = service.wa_message %}
+{% include "partials/cta.html" %}
+{% endblock %}

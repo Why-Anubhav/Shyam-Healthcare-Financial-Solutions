@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+{% set hero_title = "Disclosures" %}
+{% set hero_text = "Important information about our services." %}
+{% include "partials/page-hero.html" %}
+<section class="section">
+  <div class="container narrow prose">
+    <p class="muted-note">Draft for review by the business and its legal adviser before publication.</p>
+    <h2>Insurance</h2>
+    <p>Insurance is the subject matter of solicitation. Policy benefits, terms, conditions and exclusions are as per the insurer's policy document.</p>
+    <h2>Investments</h2>
+    <p>Mutual fund investments are subject to market risks. Read all scheme-related documents carefully. Past performance is not an indicator of future returns. Returns are not guaranteed.</p>
+    <h2>Loans</h2>
+    <p>We assist customers with loan enquiries and applications and are not a lender. Approval, interest rates and fees are decided by the lender.</p>
+    <h2>Claims, TPA and empanelment</h2>
+    <p>Claim approval remains subject to the insurer's terms and conditions. Empanelment is subject to the approval of the respective insurer or TPA. We do not guarantee outcomes or timelines.</p>
+    <h2>Audit services</h2>
+    <p>Pharmacy audit findings depend on the information and access provided, and do not replace statutory audits or legal and tax advice.</p>
+    <h2>Registrations</h2>
+    {% set r = site.regulatory %}
+    {% if r.irdai_registration or r.amfi_arn or r.sebi_registration or r.other %}
+    <ul>
+      {% if r.irdai_registration %}<li>IRDAI registration: {{ r.irdai_registration }}</li>{% endif %}
+      {% if r.amfi_arn %}<li>AMFI ARN: {{ r.amfi_arn }}</li>{% endif %}
+      {% if r.sebi_registration %}<li>SEBI registration: {{ r.sebi_registration }}</li>{% endif %}
+      {% if r.other %}<li>{{ r.other }}</li>{% endif %}
+    </ul>
+    {% else %}
+    <p class="muted-note">Registration and licence details to be added here once verified by the business.</p>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-label="Shyam Healthcare &amp; Financial Solutions logo (redrawn from business card)">
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C4661C"/><stop offset="1" stop-color="#7A3A1E"/></linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B4561E"/><stop offset=".55" stop-color="#8A3B1E"/><stop offset="1" stop-color="#5E2418"/></linearGradient>
+    <linearGradient id="swoosh" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#E8A04A"/><stop offset="1" stop-color="#D9822B"/></linearGradient>
+    <path id="top" d="M97,166 A188,188 0 0 1 423,166"/>
+    <path id="bottom" d="M72,348 A207,207 0 0 0 448,348"/>
+  </defs>
+  <circle cx="260" cy="260" r="250" fill="url(#ring)"/>
+  <circle cx="260" cy="260" r="229" fill="#EEE9E3"/>
+  <circle cx="260" cy="260" r="165" fill="url(#core)"/>
+  <circle cx="52" cy="268" r="7" fill="#8A2D4A"/><circle cx="468" cy="268" r="7" fill="#8A2D4A"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="500" fill="#8A2D4A">
+    <text font-size="31" letter-spacing="1.5"><textPath href="#top" startOffset="50%" text-anchor="middle">SHYAM HEALTHCARE</textPath></text>
+    <text font-size="24" letter-spacing="1"><textPath href="#bottom" startOffset="50%" text-anchor="middle">&amp; FINANCIAL SOLUTIONS</textPath></text>
+  </g>
+  <!-- swoosh + arrow -->
+  <path d="M150,400 C128,320 205,255 292,178" fill="none" stroke="#E9DCCB" stroke-width="15" stroke-linecap="round"/>
+  <path d="M122,335 C118,255 205,218 292,148" fill="none" stroke="url(#swoosh)" stroke-width="24" stroke-linecap="round"/>
+  <path d="M320,98 L276,114 L292,130 L304,142 Z" fill="#EBDCCB"/>
+  <!-- cross -->
+  <rect x="326" y="202" width="78" height="28" fill="#EBDCCB"/><rect x="351" y="178" width="28" height="76" fill="#EBDCCB"/>
+  <!-- caduceus -->
+  <path d="M258,278 C232,262 196,266 166,290 C200,286 230,292 258,303 Z" fill="#EADFCF"/>
+  <path d="M262,278 C288,262 324,266 354,290 C320,286 290,292 262,303 Z" fill="#EADFCF"/>
+  <rect x="257" y="256" width="6" height="162" rx="3" fill="#EADFCF"/>
+  <circle cx="260" cy="252" r="9" fill="#EADFCF"/>
+  <path d="M261,305 C300,318 296,338 262,348 C228,358 228,378 262,390" fill="none" stroke="#C57A2E" stroke-width="9" stroke-linecap="round"/>
+  <path d="M259,305 C222,318 226,338 260,348 C294,358 294,378 260,390" fill="none" stroke="#E5B26E" stroke-width="7" stroke-linecap="round"/>
+  <!-- leaves -->
+  <path d="M258,506 C244,494 228,496 222,506 C236,514 250,514 258,506 Z" fill="#E08A33"/>
+  <path d="M262,506 C276,494 292,496 298,506 C284,514 270,514 262,506 Z" fill="#C46A21"/>
+</svg>

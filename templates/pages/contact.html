@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block content %}
+{% set hero_title = "Contact Us" %}
+{% set hero_text = "Call, message us on WhatsApp or email. We will be glad to help." %}
+{% include "partials/page-hero.html" %}
+
+<section class="section">
+  <div class="container">
+    <div class="grid grid-3">
+      <div class="card contact-card">
+        <span class="card-icon">{{ icon('message-circle') }}</span>
+        <h3>WhatsApp</h3>
+        <p>The quickest way to reach us.</p>
+        <a class="btn btn-primary" href="{{ '' | wa('Hello, I would like to know more about your services.') }}" target="_blank" rel="noopener">Chat on {{ site.whatsapp.display }}</a>
+      </div>
+      <div class="card contact-card">
+        <span class="card-icon">{{ icon('phone') }}</span>
+        <h3>Call us</h3>
+        {% for p in site.phones %}<p><a class="big-link" href="{{ p.tel | tel }}">{{ p.display }}</a></p>{% endfor %}
+      </div>
+      <div class="card contact-card">
+        <span class="card-icon">{{ icon('mail') }}</span>
+        <h3>Email</h3>
+        <p><a class="big-link" href="{{ site.email | mailto }}">{{ site.email }}</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">Visit us</p>
+      <h2>Our office</h2>
+      <address class="address">
+        <strong>{{ site.name }}</strong><br>
+        {% for l in site.address.lines %}{{ l }}{% if not loop.last %}<br>{% endif %}{% endfor %}
+      </address>
+      <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query={{ site.address.map_query | urlencode }}" target="_blank" rel="noopener">{{ icon('external-link') }}Open in Google Maps</a>
+      <div class="notice">
+        {{ icon('lock') }}
+        <p><strong>Please keep it safe.</strong> Do not send medical records, bank details, passwords, OTPs or identity documents in your first message. Our team will tell you what is needed and how to share it.</p>
+      </div>
+    </div>
+    <div class="map">
+      <iframe title="Map showing {{ site.name }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q={{ site.address.map_query | urlencode }}&amp;output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head center"><p class="eyebrow">Quick enquiry</p><h2>Message us about a service</h2><p>Each button opens WhatsApp with a ready message.</p></div>
+    <div class="quick-wa">
+      {% for s in services %}
+      <a class="btn btn-outline" href="{{ '' | wa(s.wa_message) }}" target="_blank" rel="noopener">{{ icon(s.icon) }}{{ s.nav_title }}</a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

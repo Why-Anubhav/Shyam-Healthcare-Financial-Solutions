@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }}</title>
+  <meta name="description" content="{{ page.description }}">
+  <link rel="canonical" href="{{ canonical }}">
+  {% if noindex is defined %}<meta name="robots" content="noindex">{% endif %}
+  <meta name="theme-color" content="#7A1F2B">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:title" content="{{ page.title }}">
+  <meta property="og:description" content="{{ page.description }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:locale" content="en_IN">
+  {% if site.assets.og_image %}<meta property="og:image" content="{{ site.assets.og_image | absolute }}">{% endif %}
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/images/favicon.png" type="image/png">
+  <link rel="preload" href="/fonts/manrope-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/css/styles.css">
+  {% for j in jsonld %}<script type="application/ld+json">{{ j }}</script>
+  {% endfor %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% include "partials/header.html" %}
+  <main id="main">
+    {% block content %}{% endblock %}
+  </main>
+  {% include "partials/footer.html" %}
+  <a class="wa-float" href="{{ '' | wa(service.wa_message if service else 'Hello, I would like to know more about your services.') }}" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+    {{ icon('message-circle') }}<span>WhatsApp</span>
+  </a>
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

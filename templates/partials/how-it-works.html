@@ -1,0 +1,10 @@
+<ol class="steps">
+  {% for st in steps %}
+  <li class="step">
+    <span class="step-num">{{ loop.index }}</span>
+    {% if st.get('icon') %}<span class="step-icon">{{ icon(st.icon) }}</span>{% endif %}
+    <h3>{{ st.title }}</h3>
+    <p>{{ st.text }}</p>
+  </li>
+  {% endfor %}
+</ol>

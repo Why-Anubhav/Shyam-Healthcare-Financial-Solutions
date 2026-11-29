@@ -1,0 +1,135 @@
+{
+  "name": "Shyam Healthcare & Financial Solutions",
+  "short_name": "Shyam HFS",
+  "domain": "shyamhfs.com",
+  "url": "https://shyamhfs.com",
+  "tagline": "Empowering Life. Securing Futures.",
+  "tagline_caps": "EMPOWERING LIFE * SECURING FUTURES",
+  "secondary_tagline": "One destination for health, wealth & peace of mind.",
+  "brand_statement": "Trusted * Comprehensive * Caring",
+  "promise": "Your health & wealth, our responsibility.",
+  "md": {
+    "name": "Shyam Pandey",
+    "title": "Managing Director",
+    "photo": "/images/md-shyam-pandey.jpg",
+    "bio": null
+  },
+  "phones": [
+    {
+      "display": "+91 95541 61189",
+      "tel": "+919554161189"
+    },
+    {
+      "display": "+91 73928 26054",
+      "tel": "+917392826054"
+    }
+  ],
+  "whatsapp": {
+    "display": "+91 73928 26054",
+    "number": "917392826054"
+  },
+  "email": "info@shyamhfs.com",
+  "address": {
+    "lines": [
+      "Malhour Road, Opp. MVP School",
+      "Lucknow, Uttar Pradesh",
+      "India"
+    ],
+    "one_line": "Malhour Road, Opp. MVP School, Lucknow, Uttar Pradesh, India",
+    "locality": "Lucknow",
+    "region": "Uttar Pradesh",
+    "country": "IN",
+    "map_query": "Malhour Road, Opp. MVP School, Lucknow, Uttar Pradesh, India"
+  },
+  "assets": {
+    "logo": "/logos/logo-cropped.png",
+    "og_image": null
+  },
+  "regulatory": {
+    "irdai_registration": null,
+    "amfi_arn": null,
+    "sebi_registration": null,
+    "other": null
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About Us",
+      "href": "/about/"
+    },
+    {
+      "label": "Services",
+      "href": "/services/",
+      "dropdown": true
+    },
+    {
+      "label": "Healthcare Solutions",
+      "href": "/healthcare-solutions/"
+    },
+    {
+      "label": "Financial Solutions",
+      "href": "/financial-solutions/"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact/"
+    }
+  ],
+  "why_choose": [
+    {
+      "icon": "boxes",
+      "title": "Comprehensive service offerings",
+      "text": "Healthcare assistance, insurance, investments and loans, all available from one team."
+    },
+    {
+      "icon": "hand-heart",
+      "title": "Customer-focused approach",
+      "text": "We start with your situation and requirements, not with a product to sell."
+    },
+    {
+      "icon": "user-round",
+      "title": "Personalised assistance",
+      "text": "Direct conversations with our team so that guidance fits your needs."
+    },
+    {
+      "icon": "map-pin",
+      "title": "Convenient access",
+      "text": "Healthcare and financial solutions under one roof in Lucknow, reachable by call, WhatsApp or email."
+    },
+    {
+      "icon": "badge-check",
+      "title": "Professional guidance",
+      "text": "Clear explanations of options, documentation and processes in simple language."
+    },
+    {
+      "icon": "handshake",
+      "title": "Long-term relationships",
+      "text": "We aim to be a dependable partner for your family or business over the years."
+    }
+  ],
+  "how_it_works": [
+    {
+      "icon": "search",
+      "title": "Explore our services",
+      "text": "Browse our healthcare and financial solutions and find what fits you."
+    },
+    {
+      "icon": "clipboard-list",
+      "title": "Share your requirements",
+      "text": "Tell us what you need by WhatsApp, phone or email."
+    },
+    {
+      "icon": "headset",
+      "title": "Connect with our team",
+      "text": "A member of our team gets in touch to understand your situation."
+    },
+    {
+      "icon": "handshake",
+      "title": "Receive guidance and assistance",
+      "text": "We guide you through options and the steps involved."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-hero services-hero">
+  <div class="container sh-grid">
+    <div>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol>
+        {% for n, u in crumbs %}<li>{% if not loop.last %}<a href="{{ u }}">{{ n }}</a>{% else %}<span aria-current="page">{{ n }}</span>{% endif %}</li>{% endfor %}
+      </ol></nav>
+      <h1>Our Services</h1>
+      <p class="lead">Healthcare and financial solutions from one trusted team. Pick a service to explore, or message us directly.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary btn-lg" href="{{ '' | wa('Hello, I would like to know more about your services.') }}" target="_blank" rel="noopener">{{ icon('message-circle') }}Ask on WhatsApp</a>
+        <a class="btn btn-outline btn-lg" href="{{ site.phones[0].tel | tel }}">{{ icon('phone') }}Call us</a>
+      </div>
+    </div>
+    <div class="sh-tiles" aria-label="Quick links to services">
+      {% for s in services %}
+      <a class="sh-tile sh-{{ s.division }}" href="{{ s.url }}" style="--d:{{ loop.index0 }}">
+        <span class="sh-ic">{{ icon(s.icon) }}</span>
+        <span>{{ s.nav_title }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-bar" role="group" aria-label="Filter services">
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All services <b>{{ services | length }}</b></button>
+      <button type="button" class="filter-btn" data-filter="healthcare" aria-pressed="false">{{ icon('stethoscope') }}Healthcare <b>{{ services | selectattr('division', 'equalto', 'healthcare') | list | length }}</b></button>
+      <button type="button" class="filter-btn" data-filter="financial" aria-pressed="false">{{ icon('landmark') }}Financial <b>{{ services | selectattr('division', 'equalto', 'financial') | list | length }}</b></button>
+    </div>
+    <div class="grid grid-3 filterable">
+      {% for s in services %}{% include "partials/service-card.html" %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head center"><p class="eyebrow">Find your fit</p><h2>Not sure where to start?</h2></div>
+    <div class="grid grid-3">
+      <a class="card tile-link" href="/healthcare-solutions/"><span class="card-icon">{{ icon('stethoscope') }}</span><h3>For hospitals &amp; pharmacies</h3><p>TPA empanelment, claim support and pharmacy audits.</p><span class="link-arrow">Healthcare Solutions {{ icon('arrow-right') }}</span></a>
+      <a class="card tile-link" href="/financial-solutions/"><span class="card-icon">{{ icon('piggy-bank') }}</span><h3>For families &amp; individuals</h3><p>Insurance, SIP and mutual funds, and loans.</p><span class="link-arrow">Financial Solutions {{ icon('arrow-right') }}</span></a>
+      <a class="card tile-link" href="/contact/"><span class="card-icon">{{ icon('headset') }}</span><h3>Talk to us first</h3><p>Describe your situation and we will point you to the right service.</p><span class="link-arrow">Contact Us {{ icon('arrow-right') }}</span></a>
+    </div>
+  </div>
+</section>
+{% include "partials/partners.html" %}
+{% include "partials/cta.html" %}
+{% endblock %}

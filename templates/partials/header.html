@@ -1,0 +1,40 @@
+<header class="site-header" id="site-header">
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span class="topbar-tag">{{ site.secondary_tagline }}</span>
+      <span class="topbar-links">
+        {% for p in site.phones %}<a href="{{ p.tel | tel }}">{{ icon('phone') }}{{ p.display }}</a>{% endfor %}
+        <a href="{{ site.email | mailto }}" class="hide-sm">{{ icon('mail') }}{{ site.email }}</a>
+      </span>
+    </div>
+  </div>
+  <div class="container nav-wrap">
+    {% include "partials/logo.html" %}
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+      <span class="icon-open">{{ icon('menu') }}</span><span class="icon-close">{{ icon('x') }}</span>
+    </button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+      <ul>
+        {% for item in site.nav %}
+        {% set current = (page.path == item.href) or (item.href != '/' and page.path.startswith(item.href)) %}
+        <li class="{{ 'has-dropdown' if item.get('dropdown') else '' }}">
+          {% if item.get('dropdown') %}
+          <div class="nav-split">
+            <a href="{{ item.href }}" {% if current %}aria-current="page"{% endif %}>{{ item.label }}</a>
+            <button type="button" class="dropdown-toggle" aria-expanded="false" aria-label="Show service list">{{ icon('chevron-down') }}</button>
+          </div>
+          <ul class="dropdown">
+            {% for s in services %}
+            <li><a href="{{ s.url }}">{{ icon(s.icon) }}<span>{{ s.nav_title }}</span></a></li>
+            {% endfor %}
+          </ul>
+          {% else %}
+          <a href="{{ item.href }}" {% if current %}aria-current="page"{% endif %}>{{ item.label }}</a>
+          {% endif %}
+        </li>
+        {% endfor %}
+        <li class="nav-cta"><a class="btn btn-primary" href="/contact/">Get Consultation</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>

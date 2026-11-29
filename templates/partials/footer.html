@@ -1,0 +1,48 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-about">
+      {% include "partials/logo.html" %}
+      <p>{{ site.name }} brings healthcare assistance and financial services together under one roof in Lucknow.</p>
+      <p class="footer-tag">{{ site.tagline_caps }}</p>
+    </div>
+    <div>
+      <h2 class="footer-h">Quick links</h2>
+      <ul>
+        {% for item in site.nav %}<li><a href="{{ item.href }}">{{ item.label }}</a></li>{% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-h">Healthcare services</h2>
+      <ul>
+        {% for i in divisions.healthcare['items'] %}<li><a href="{{ i.url }}">{{ i.title }}</a></li>{% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-h">Financial services</h2>
+      <ul>
+        {% for i in divisions.financial['items'] %}<li><a href="{{ i.url }}">{{ i.title }}</a></li>{% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-h">Contact</h2>
+      <ul class="footer-contact">
+        {% for p in site.phones %}<li>{{ icon('phone') }}<a href="{{ p.tel | tel }}">{{ p.display }}</a></li>{% endfor %}
+        <li>{{ icon('message-circle') }}<a href="{{ '' | wa }}" target="_blank" rel="noopener">WhatsApp {{ site.whatsapp.display }}</a></li>
+        <li>{{ icon('mail') }}<a href="{{ site.email | mailto }}">{{ site.email }}</a></li>
+        <li>{{ icon('map-pin') }}<span>{{ site.address.one_line }}</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-legal">
+    <p class="disclosure">
+      Insurance is the subject matter of solicitation. Mutual fund investments are subject to market risks; read all scheme-related documents carefully. We assist with loan applications and are not a lender. Claim approval, empanelment and loan approval rest with the respective insurer, TPA or lender. See our <a href="/disclosures/">disclosures</a>.
+      {% if site.regulatory.irdai_registration %}IRDAI Reg. No.: {{ site.regulatory.irdai_registration }}.{% endif %}
+      {% if site.regulatory.amfi_arn %}AMFI ARN: {{ site.regulatory.amfi_arn }}.{% endif %}
+      {% if site.regulatory.sebi_registration %}SEBI Reg. No.: {{ site.regulatory.sebi_registration }}.{% endif %}
+    </p>
+    <div class="footer-bottom">
+      <span>&copy; {{ year }} {{ site.name }}. All rights reserved.</span>
+      <span class="footer-policy"><a href="/privacy-policy/">Privacy Policy</a><a href="/terms/">Terms &amp; Conditions</a><a href="/disclosures/">Disclosures</a></span>
+    </div>
+  </div>
+</footer>

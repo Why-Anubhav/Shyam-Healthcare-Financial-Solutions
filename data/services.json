@@ -1,0 +1,244 @@
+{
+  "divisions": {
+    "healthcare": {
+      "slug": "healthcare-solutions",
+      "title": "Healthcare Solutions",
+      "icon": "stethoscope",
+      "summary": "Support for hospitals, healthcare providers, pharmacies and patients' families, from insurance paperwork to business audits.",
+      "items": [
+        { "title": "Hospital Insurance", "service": "hospital-insurance-tpa-empanelment" },
+        { "title": "TPA Empanelment", "service": "hospital-insurance-tpa-empanelment" },
+        { "title": "Insurance Claim Assistance", "service": "insurance-claim-assistance" },
+        { "title": "Pharmacy Expert Audit", "service": "pharmacy-expert-audit" }
+      ]
+    },
+    "financial": {
+      "slug": "financial-solutions",
+      "title": "Financial Solutions",
+      "icon": "landmark",
+      "summary": "Insurance, investments and loans explained in plain language, so you can protect your family and plan ahead.",
+      "items": [
+        { "title": "Life Insurance", "service": "insurance-solutions" },
+        { "title": "Health Insurance", "service": "insurance-solutions" },
+        { "title": "Motor Insurance", "service": "insurance-solutions" },
+        { "title": "SIP and Mutual Funds", "service": "wealth-building" },
+        { "title": "Home Loans", "service": "loan-solutions" },
+        { "title": "Car Loans", "service": "loan-solutions" },
+        { "title": "Business Loans", "service": "loan-solutions" }
+      ]
+    }
+  },
+  "services": [
+    {
+      "slug": "insurance-solutions",
+      "division": "financial",
+      "title": "Insurance Solutions",
+      "icon": "shield-check",
+      "summary": "Guidance on life, health and motor insurance so that you and your family are protected against life's uncertainties.",
+      "seo_title": "Insurance Services in Lucknow: Life, Health & Motor Insurance",
+      "seo_description": "Life, health and motor insurance assistance in Lucknow from Shyam Healthcare & Financial Solutions. Simple explanations and personal guidance.",
+      "wa_message": "Hello, I would like to know more about Insurance Solutions (life / health / motor insurance).",
+      "intro": "Choosing insurance can feel confusing. Our team explains the options in plain language, helps you compare what matters, and supports you with the paperwork, so you can make a decision with confidence.",
+      "covers": [
+        { "icon": "heart", "title": "Life Insurance", "text": "Understand protection and long-term plans designed to support your family's financial security." },
+        { "icon": "heart-pulse", "title": "Health Insurance", "text": "Learn about cover for medical expenses for individuals, families and senior citizens." },
+        { "icon": "car", "title": "Motor Insurance", "text": "Assistance with insurance for your car or two-wheeler, including renewals." }
+      ],
+      "benefits": [
+        "Plain-language explanation of policy features and exclusions",
+        "Help understanding which cover suits your situation",
+        "Support with documentation and renewals",
+        "A single point of contact for your insurance questions"
+      ],
+      "steps": [
+        { "title": "Tell us what you need", "text": "Share who you want to protect and your basic requirements." },
+        { "title": "Understand your options", "text": "We explain the available types of cover and what to look out for." },
+        { "title": "Choose with clarity", "text": "You decide at your own pace, with our guidance." },
+        { "title": "Ongoing support", "text": "We remain available for renewals and questions." }
+      ],
+      "faqs": [
+        { "q": "Which insurance should I look at first?", "a": "It depends on your situation. Many families begin with health and life cover. Talk to our team and we will explain the options." },
+        { "q": "Can you help me renew an existing policy?", "a": "Yes. Contact us with your renewal requirement and we will guide you through the process." },
+        { "q": "Should I send my policy documents on WhatsApp?", "a": "Please do not share identity documents or sensitive records in the first message. Our team will tell you what is needed and how to share it safely." }
+      ],
+      "disclaimer": "Insurance is the subject matter of solicitation. Policy benefits, terms, conditions and exclusions are as per the insurer's policy document. Please read the policy wording carefully before purchasing."
+    },
+    {
+      "slug": "wealth-building",
+      "division": "financial",
+      "title": "Wealth Building",
+      "icon": "trending-up",
+      "summary": "Investment assistance for SIPs and mutual funds, to help you plan for long-term goals with discipline.",
+      "seo_title": "SIP & Mutual Fund Assistance in Lucknow",
+      "seo_description": "SIP and mutual fund investment assistance in Lucknow from Shyam Healthcare & Financial Solutions. Long-term wealth planning guidance.",
+      "wa_message": "Hello, I would like to know more about Wealth Building (SIP / mutual funds).",
+      "intro": "Building wealth is a long-term habit. We help you understand investing options such as SIPs and mutual funds, and assist you in getting started with a plan that matches your goals and comfort with risk.",
+      "covers": [
+        { "icon": "piggy-bank", "title": "SIP", "text": "Understand how investing a fixed amount regularly can help you build a disciplined investing habit." },
+        { "icon": "trending-up", "title": "Mutual Funds", "text": "Learn about different types of mutual fund schemes and how they relate to your goals." },
+        { "icon": "sparkles", "title": "Long-term wealth creation", "text": "Think about goals such as education, a home or retirement, and how investing can support them." },
+        { "icon": "handshake", "title": "Investment assistance", "text": "Help with getting started and with the process involved." }
+      ],
+      "benefits": [
+        "Simple explanations of investment concepts",
+        "Focus on long-term goals and regular investing",
+        "Help with the investing process",
+        "Respectful of your comfort with risk"
+      ],
+      "steps": [
+        { "title": "Discuss your goals", "text": "Tell us what you are planning for and your time horizon." },
+        { "title": "Learn the options", "text": "We explain relevant investment choices and associated risks." },
+        { "title": "Get started", "text": "We assist you through the steps of beginning your investments." },
+        { "title": "Stay on track", "text": "We remain available for your questions as you continue." }
+      ],
+      "faqs": [
+        { "q": "Is there a minimum amount to start a SIP?", "a": "Minimum amounts vary by scheme. Our team can explain the current requirements when you contact us." },
+        { "q": "Are returns guaranteed?", "a": "No. Mutual fund investments are subject to market risks and returns are not guaranteed." },
+        { "q": "How long should I stay invested?", "a": "It depends on your goals and the type of investment. We can discuss the time horizon that suits your plan." }
+      ],
+      "disclaimer": "Mutual fund investments are subject to market risks. Please read all scheme-related documents carefully before investing. Past performance is not an indicator of future returns, and returns are not guaranteed."
+    },
+    {
+      "slug": "loan-solutions",
+      "division": "financial",
+      "title": "Loans, All Types",
+      "nav_title": "Loan Solutions",
+      "icon": "landmark",
+      "summary": "Assistance with home, car, business and other loan requirements, from understanding options to the application process.",
+      "seo_title": "Home, Car & Business Loan Assistance in Lucknow",
+      "seo_description": "Home loan, car loan and business loan assistance in Lucknow from Shyam Healthcare & Financial Solutions. Guidance through the application process.",
+      "wa_message": "Hello, I would like to know more about Loan Solutions (home / car / business loan).",
+      "intro": "Whether you are buying a home, a car or growing a business, the right loan can help. We guide you through your options and the documentation, and support you through the application process.",
+      "covers": [
+        { "icon": "home", "title": "Home Loans", "text": "Guidance for purchasing, constructing or improving a home." },
+        { "icon": "car", "title": "Car Loans", "text": "Assistance with financing a new or used vehicle." },
+        { "icon": "briefcase", "title": "Business Loans", "text": "Support for businesses looking at funding for working capital or expansion." },
+        { "icon": "banknote", "title": "Other loan products", "text": "Ask us about other loan requirements. We will let you know how we can help." }
+      ],
+      "benefits": [
+        "Clear explanation of loan options and the process",
+        "Help preparing and organising documents",
+        "Support during the application",
+        "A single contact to ask questions"
+      ],
+      "steps": [
+        { "title": "Share your requirement", "text": "Tell us the type of loan and the purpose." },
+        { "title": "Understand the options", "text": "We explain the process and the documents usually needed." },
+        { "title": "Application support", "text": "We help you with the application steps." },
+        { "title": "Follow through", "text": "We stay in touch as the process moves forward." }
+      ],
+      "faqs": [
+        { "q": "Are you a lender?", "a": "No. We assist customers with loan requirements and applications. Loan approval, interest rates and terms are decided by the lender." },
+        { "q": "Which documents are usually needed?", "a": "This depends on the loan type and the lender. Our team will explain what is typically required." },
+        { "q": "Can you guarantee approval?", "a": "No. Approval is at the sole discretion of the lender." }
+      ],
+      "disclaimer": "Shyam Healthcare & Financial Solutions assists customers with loan enquiries and applications and does not itself lend money. Loan approval, interest rates, fees and terms are decided solely by the lending institution and are subject to its eligibility criteria."
+    },
+    {
+      "slug": "hospital-insurance-tpa-empanelment",
+      "division": "healthcare",
+      "title": "Hospital Insurance & TPA Empanelment",
+      "icon": "hospital",
+      "summary": "Assistance for hospitals and healthcare providers with insurance processes and TPA empanelment requirements.",
+      "seo_title": "Hospital TPA Empanelment & Insurance Assistance in Lucknow",
+      "seo_description": "Hospital insurance and TPA empanelment assistance in Lucknow for hospitals, nursing homes and clinics. Shyam Healthcare & Financial Solutions.",
+      "wa_message": "Hello, I would like to know more about Hospital Insurance & TPA Empanelment assistance for my hospital / clinic.",
+      "intro": "Working with insurers and Third Party Administrators (TPAs) involves paperwork and process. We help hospitals and healthcare providers understand what is involved and organise their submissions, so your team can stay focused on patient care.",
+      "covers": [
+        { "icon": "file-check-2", "title": "Service overview", "text": "Understanding how insurer and TPA relationships work for healthcare providers." },
+        { "icon": "clipboard-check", "title": "Empanelment assistance", "text": "Help preparing and organising documentation for empanelment applications." },
+        { "icon": "hospital", "title": "Hospital insurance guidance", "text": "Guidance on insurance-related processes for your facility." }
+      ],
+      "benefits": [
+        "Clarity on what documents and details are usually required",
+        "Better organised applications",
+        "Less administrative burden on your team",
+        "A dedicated point of contact"
+      ],
+      "steps": [
+        { "title": "Initial discussion", "text": "We learn about your hospital or clinic and your goals." },
+        { "title": "Requirement review", "text": "We explain the typical requirements and what you need to prepare." },
+        { "title": "Documentation support", "text": "We help organise and review your documents." },
+        { "title": "Application assistance", "text": "We assist with the submission process and follow-up." }
+      ],
+      "faqs": [
+        { "q": "Who is this service for?", "a": "Hospitals, nursing homes, clinics and other healthcare providers who want to work with insurers and TPAs." },
+        { "q": "Can you guarantee empanelment?", "a": "No. Empanelment decisions are made by the respective insurer or TPA." },
+        { "q": "How long does empanelment take?", "a": "Timelines vary by insurer or TPA and cannot be promised. We can explain what to expect." }
+      ],
+      "disclaimer": "We provide advisory and documentation assistance only. Empanelment is subject to the approval, criteria and discretion of the respective insurer or TPA. No approval or timeline is guaranteed."
+    },
+    {
+      "slug": "insurance-claim-assistance",
+      "division": "healthcare",
+      "title": "Insurance Claim Assistance",
+      "icon": "file-text",
+      "summary": "Guidance and documentation help for health and motor insurance claims, from intimation to follow-up.",
+      "seo_title": "Insurance Claim Assistance in Lucknow: Health & Motor Claims",
+      "seo_description": "Health and motor insurance claim assistance in Lucknow. Documentation help and process guidance from Shyam Healthcare & Financial Solutions.",
+      "wa_message": "Hello, I need assistance with an insurance claim (health / motor).",
+      "intro": "A claim often arrives at a stressful time. We help you understand the process, prepare the right documents and follow the steps, so you can focus on what matters.",
+      "covers": [
+        { "icon": "heart-pulse", "title": "Health insurance claims", "text": "Guidance for cashless and reimbursement claims." },
+        { "icon": "car", "title": "Motor insurance claims", "text": "Guidance on the steps after an accident or damage." },
+        { "icon": "file-text", "title": "Documentation assistance", "text": "Help understanding and organising the documents your insurer asks for." },
+        { "icon": "clipboard-list", "title": "Claim process guidance", "text": "A clear walk-through of what happens at each stage." }
+      ],
+      "benefits": [
+        "Clarity on the claim process",
+        "Help with organising documents",
+        "Reduced confusion during a stressful time",
+        "Support with follow-ups"
+      ],
+      "steps": [
+        { "title": "Tell us the situation", "text": "Share the type of claim and the insurer." },
+        { "title": "Understand the process", "text": "We explain the steps and documents needed." },
+        { "title": "Prepare documents", "text": "We help you organise what is required." },
+        { "title": "Follow the process", "text": "We guide you through submission and follow-ups." }
+      ],
+      "faqs": [
+        { "q": "Will my claim be approved?", "a": "Claim approval remains subject to the insurer's terms and conditions. We help with guidance and documentation but cannot guarantee settlement." },
+        { "q": "Should I share medical records over WhatsApp?", "a": "Please do not send sensitive medical records or identity documents in the first message. We will tell you how to share what is needed." },
+        { "q": "Can you help with a policy that I did not buy through you?", "a": "Please contact us with details and we will let you know how we can help." }
+      ],
+      "disclaimer": "Claim approval and settlement are decided solely by the insurer and remain subject to the policy's terms, conditions and exclusions. Our assistance does not guarantee the outcome of any claim."
+    },
+    {
+      "slug": "pharmacy-expert-audit",
+      "division": "healthcare",
+      "title": "Pharmacy Expert Audit",
+      "icon": "pill",
+      "summary": "Stock, inventory and financial review for pharmacy owners and healthcare businesses, with practical business insights.",
+      "seo_title": "Pharmacy Audit Services in Lucknow: Stock & Inventory Audit",
+      "seo_description": "Pharmacy stock audit, inventory review and financial audit in Lucknow for pharmacy owners and healthcare businesses.",
+      "wa_message": "Hello, I would like to know more about Pharmacy Expert Audit for my pharmacy.",
+      "intro": "For a pharmacy, accurate stock and healthy finances go hand in hand. Our audit service reviews your inventory and records, reconciles differences and gives you a clearer picture of how your business is running.",
+      "audience": "Pharmacy owners, medical stores and healthcare businesses that maintain stock.",
+      "covers": [
+        { "icon": "package-search", "title": "Pharmacy stock audit", "text": "A physical and records-based check of your stock." },
+        { "icon": "boxes", "title": "Inventory review", "text": "A look at stock levels, movement and ageing, such as items nearing expiry." },
+        { "icon": "receipt-text", "title": "Financial audit", "text": "A review of financial records connected to your pharmacy operations." },
+        { "icon": "scale", "title": "Stock reconciliation", "text": "Matching physical stock with your records and identifying differences." },
+        { "icon": "trending-up", "title": "Business insights", "text": "Practical observations to help you manage your pharmacy better." }
+      ],
+      "benefits": [
+        "A clearer, more accurate view of your stock",
+        "Identification of differences and gaps",
+        "Better awareness of inventory movement",
+        "Practical suggestions for improvement"
+      ],
+      "steps": [
+        { "title": "Discuss your pharmacy", "text": "We learn about your business and what you want reviewed." },
+        { "title": "Plan the audit", "text": "We agree the scope and schedule." },
+        { "title": "Review and reconcile", "text": "We check stock, inventory and records." },
+        { "title": "Share findings", "text": "We present what we found along with practical insights." }
+      ],
+      "faqs": [
+        { "q": "Who should consider a pharmacy audit?", "a": "Pharmacy owners and healthcare businesses that want a clear picture of their stock and finances." },
+        { "q": "Will the audit disrupt my daily operations?", "a": "We will discuss and plan the schedule with you to keep disruption to a minimum." },
+        { "q": "Is my business information kept confidential?", "a": "Yes. Please ask us about confidentiality before we begin." }
+      ],
+      "disclaimer": "Audit findings are based on the information, records and access provided by the client at the time of review. This service does not replace statutory audits or legal and tax advice."
+    }
+  ]
+}

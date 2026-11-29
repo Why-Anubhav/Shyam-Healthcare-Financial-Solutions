@@ -1,0 +1,8 @@
+<div class="faq">
+  {% for f in faqs %}
+  <details>
+    <summary>{{ f.q }}<span class="faq-icon">{{ icon('chevron-down') }}</span></summary>
+    <p>{{ f.a }}</p>
+  </details>
+  {% endfor %}
+</div>

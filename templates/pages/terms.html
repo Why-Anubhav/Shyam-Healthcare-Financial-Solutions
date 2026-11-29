@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+{% set hero_title = "Terms & Conditions" %}
+{% set hero_text = "Terms for using this website." %}
+{% include "partials/page-hero.html" %}
+<section class="section">
+  <div class="container narrow prose">
+    <p class="muted-note">Draft for review by the business and its legal adviser before publication. Last updated: {{ year }}.</p>
+    <h2>General information only</h2>
+    <p>The content on this website is for general information. It is not personalised financial, investment, insurance, legal, tax or medical advice. Please speak to our team about your specific situation.</p>
+    <h2>No guarantees</h2>
+    <p>We do not guarantee investment returns, insurance claim settlement, loan approval or TPA/insurer empanelment. These decisions are made by the relevant insurer, lender, TPA or other institution under its own terms and conditions.</p>
+    <h2>Third-party products</h2>
+    <p>Insurance, mutual fund and loan products are offered by their respective providers, and their terms apply. Please read all policy and scheme documents carefully.</p>
+    <h2>Use of the website</h2>
+    <p>You may use this site for lawful purposes only. We try to keep the information accurate, but it may change without notice.</p>
+    <h2>Links to other sites</h2>
+    <p>We are not responsible for the content or practices of third-party sites such as WhatsApp or Google Maps.</p>
+    <h2>Governing law</h2>
+    <p>These terms are governed by the laws of India. Courts at Lucknow, Uttar Pradesh have jurisdiction.</p>
+    <h2>Contact</h2>
+    <p><a href="{{ site.email | mailto }}">{{ site.email }}</a></p>
+  </div>
+</section>
+{% endblock %}

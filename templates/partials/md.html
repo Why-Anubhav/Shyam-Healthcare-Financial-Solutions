@@ -1,0 +1,25 @@
+<section class="section section-alt" id="managing-director">
+  <div class="container md-grid">
+    <div class="md-photo">
+      {% if site.md.photo %}
+      <img src="{{ site.md.photo }}" alt="{{ site.md.name }}, {{ site.md.title }} of {{ site.name }}" width="420" height="525" loading="lazy">
+      {% else %}
+      {# PLACEHOLDER: set md.photo in data/site.json after adding the photograph to static/images/ #}
+      <div class="placeholder" role="img" aria-label="Photograph of {{ site.md.name }} to be added">
+        {{ icon('user-round') }}<span>Photograph of {{ site.md.name }}<br>to be added</span>
+      </div>
+      {% endif %}
+    </div>
+    <div>
+      <p class="eyebrow">Managing Director</p>
+      <h2>{{ site.md.name }}</h2>
+      {% if site.md.bio %}
+      <p>{{ site.md.bio }}</p>
+      {% else %}
+      <p>{{ site.md.name }} leads {{ site.name }}. Our promise to every customer: {{ site.promise }}</p>
+      <p class="muted-note">A short professional introduction will be added here once verified information is supplied by the business.</p>
+      {% endif %}
+      <a class="btn btn-primary" href="{{ '' | wa('Hello, I would like to speak with the team at ' ~ site.name ~ '.') }}" target="_blank" rel="noopener">Talk to Our Team</a>
+    </div>
+  </div>
+</section>

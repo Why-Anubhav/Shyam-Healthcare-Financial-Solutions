@@ -1,0 +1,32 @@
+<section class="partners" aria-labelledby="partners-title">
+  <div class="partners-head">
+    <div class="container partners-head-inner">
+      <div>
+        <p class="eyebrow eyebrow-light">Our insurance partners</p>
+        <h2 id="partners-title">{{ partners.title }}</h2>
+        <p>Guidance across leading general and health insurers in India.</p>
+      </div>
+      <a class="btn btn-gold" href="{{ '' | wa('Hello, I would like help choosing an insurance company and plan.') }}" target="_blank" rel="noopener">Get Guidance</a>
+    </div>
+    <svg class="partners-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0,40 C240,90 480,0 720,30 C960,60 1200,90 1440,30 L1440,80 L0,80 Z" fill="#FAF7F2"/><path d="M0,52 C260,95 520,15 760,42 C1000,70 1220,92 1440,48" fill="none" stroke="#C9A14A" stroke-width="2.5"/></svg>
+  </div>
+  <div class="partners-body">
+    <div class="container">
+      <div class="marquee-bar">
+        <h3 class="marquee-title">Leading insurers</h3>
+        <button type="button" class="marquee-toggle" aria-pressed="false"><span>Pause</span></button>
+      </div>
+    </div>
+    <div class="marquee" role="region" aria-label="Insurance company logos">
+      <ul class="marquee-track">
+        {% for p in partners.partners %}
+        <li class="logo-card"><img src="/logos/partners/{{ p.file }}" alt="{{ p.name }}" {% if p.w %}width="{{ p.w }}" height="{{ p.h }}"{% endif %} loading="lazy"></li>
+        {% endfor %}
+        {% for p in partners.partners %}
+        <li class="logo-card" aria-hidden="true"><img src="/logos/partners/{{ p.file }}" alt="" {% if p.w %}width="{{ p.w }}" height="{{ p.h }}"{% endif %} loading="lazy"></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <p class="container partners-note">Company names and logos are trademarks of their respective owners and are shown for identification only. Logos sourced from the General Insurance Council website (gicouncil.in). This does not imply endorsement.</p>
+  </div>
+</section>

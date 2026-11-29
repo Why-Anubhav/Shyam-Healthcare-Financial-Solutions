@@ -1,0 +1,197 @@
+{
+  "title": "Insurance Companies We Work With",
+  "partners": [
+    {
+      "name": "Bajaj General Insurance",
+      "file": "Bajaj_General_Logo.jpg",
+      "w": 480,
+      "h": 257
+    },
+    {
+      "name": "Cholamandalam MS General Insurance",
+      "file": "chola_ms.png",
+      "w": 420,
+      "h": 110
+    },
+    {
+      "name": "Go Digit General Insurance",
+      "file": "digit.png",
+      "w": 359,
+      "h": 181
+    },
+    {
+      "name": "HDFC ERGO General Insurance",
+      "file": "hdfc.png",
+      "w": 243,
+      "h": 264
+    },
+    {
+      "name": "ICICI Lombard General Insurance",
+      "file": "icici-lombard.png",
+      "w": 420,
+      "h": 111
+    },
+    {
+      "name": "IFFCO-TOKIO General Insurance",
+      "file": "iffco-tokio.png",
+      "w": 420,
+      "h": 228
+    },
+    {
+      "name": "Zurich Kotak General Insurance",
+      "file": "kotak-general.png",
+      "w": 256,
+      "h": 69
+    },
+    {
+      "name": "Liberty General Insurance",
+      "file": "liberty-general.png",
+      "w": 420,
+      "h": 168
+    },
+    {
+      "name": "Magma General Insurance",
+      "file": "magma-hdi-general.png",
+      "w": 420,
+      "h": 114
+    },
+    {
+      "name": "IndusInd General Insurance",
+      "file": "indusland.png",
+      "w": 480,
+      "h": 161
+    },
+    {
+      "name": "Raheja QBE General Insurance",
+      "file": "raheja-qbe.png",
+      "w": 420,
+      "h": 104
+    },
+    {
+      "name": "Royal Sundaram General Insurance",
+      "file": "royal-sundaram_new.png",
+      "w": 480,
+      "h": 216
+    },
+    {
+      "name": "SBI General Insurance",
+      "file": "sbi-general.png",
+      "w": 420,
+      "h": 130
+    },
+    {
+      "name": "Shriram General Insurance",
+      "file": "shriram-general.png",
+      "w": 420,
+      "h": 201
+    },
+    {
+      "name": "Tata AIG General Insurance",
+      "file": "tata-aig.png",
+      "w": 152,
+      "h": 150
+    },
+    {
+      "name": "Universal Sompo General Insurance",
+      "file": "usgi.png",
+      "w": 396,
+      "h": 104
+    },
+    {
+      "name": "Acko General Insurance",
+      "file": "acko.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "Zuno General Insurance",
+      "file": "zuno.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "name": "Kshema General Insurance",
+      "file": "kshema.png",
+      "w": 204,
+      "h": 52
+    },
+    {
+      "name": "Navi General Insurance",
+      "file": "navi.jpg",
+      "w": 320,
+      "h": 320
+    },
+    {
+      "name": "Generali India Insurance",
+      "file": "future-generali.png",
+      "w": 420,
+      "h": 155
+    },
+    {
+      "name": "National Insurance",
+      "file": "national-insurance-company.png",
+      "w": 410,
+      "h": 231
+    },
+    {
+      "name": "The Oriental Insurance",
+      "file": "oriental-insurance.png",
+      "w": 420,
+      "h": 142
+    },
+    {
+      "name": "The New India Assurance",
+      "file": "the-new-india-assurance-co.png",
+      "w": 480,
+      "h": 467
+    },
+    {
+      "name": "United India Insurance",
+      "file": "united-india.png",
+      "w": 344,
+      "h": 274
+    },
+    {
+      "name": "Aditya Birla Health Insurance",
+      "file": "aditya-birla.png",
+      "w": 363,
+      "h": 210
+    },
+    {
+      "name": "ManipalCigna Health Insurance",
+      "file": "manipal-cigna.png",
+      "w": 420,
+      "h": 121
+    },
+    {
+      "name": "Niva Bupa Health Insurance",
+      "file": "niva-bupa.png",
+      "w": 420,
+      "h": 201
+    },
+    {
+      "name": "Care Health Insurance",
+      "file": "care.png",
+      "w": 330,
+      "h": 232
+    },
+    {
+      "name": "Star Health & Allied Insurance",
+      "file": "star.png",
+      "w": 363,
+      "h": 174
+    },
+    {
+      "name": "Narayana Health Insurance",
+      "file": "naryana.png",
+      "w": 246,
+      "h": 98
+    },
+    {
+      "name": "Galaxy Health Insurance",
+      "file": "galaxy.png",
+      "w": 366,
+      "h": 123
+    }
+  ]
+}

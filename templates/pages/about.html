@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block content %}
+{% set hero_title = "About " ~ site.name %}
+{% set hero_text = site.secondary_tagline %}
+{% include "partials/page-hero.html" %}
+
+<section class="section">
+  <div class="container intro-grid">
+    <div>
+      <p class="eyebrow">Our story</p>
+      <h2>Healthcare and financial support under one roof</h2>
+    </div>
+    <div>
+      <p>{{ site.name }} is based on Malhour Road, Lucknow. We bring together healthcare assistance, such as hospital insurance support, TPA empanelment assistance, claim assistance and pharmacy audits, with financial services including insurance, SIP and mutual funds, and loans.</p>
+      <p>Our aim is simple: to give individuals, families, hospitals and pharmacies one dependable team to turn to for health and wealth matters.</p>
+      <p><strong>{{ site.promise }}</strong></p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head center"><p class="eyebrow">Our values</p><h2>{{ site.brand_statement.replace(' * ', ' &middot; ') | safe }}</h2></div>
+    <div class="grid grid-3">
+      <div class="why"><span class="card-icon">{{ icon('shield-check') }}</span><h3>Trusted</h3><p>Honest, clear communication, with no exaggerated promises about approvals or returns.</p></div>
+      <div class="why"><span class="card-icon">{{ icon('boxes') }}</span><h3>Comprehensive</h3><p>Healthcare and financial solutions available together, so you do not have to search in many places.</p></div>
+      <div class="why"><span class="card-icon">{{ icon('hand-heart') }}</span><h3>Caring</h3><p>Personal attention, particularly when you are dealing with health or financial worries.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head center"><p class="eyebrow">Two divisions</p><h2>What we do</h2></div>
+    <div class="grid grid-2">
+      {% for key in ['healthcare', 'financial'] %}{% set d = divisions[key] %}
+      <article class="division division-{{ key }}">
+        <span class="card-icon">{{ icon(d.icon) }}</span>
+        <h3>{{ d.title }}</h3>
+        <p>{{ d.summary }}</p>
+        <ul class="check-list">{% for i in d['items'] %}<li>{{ icon('check') }}<a href="{{ i.url }}">{{ i.title }}</a></li>{% endfor %}</ul>
+        <a class="btn {{ 'btn-primary' if key == 'healthcare' else 'btn-dark' }}" href="{{ d.url }}">Explore {{ d.title }}</a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% include "partials/partners.html" %}
+{% include "partials/md.html" %}
+{% include "partials/cta.html" %}
+{% endblock %}
